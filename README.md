@@ -1,5 +1,5 @@
-# IRSTD-Agent
-Pytorch implementation for IRSTD-Agent.
+# IRST-Agent
+Pytorch implementation for IRST-Agent.
 
 The code will be released upon acceptance.
 
